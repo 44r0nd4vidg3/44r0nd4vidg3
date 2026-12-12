@@ -4,14 +4,14 @@
 
 # `44R0N D4VIDG3`
 
-** Software Engineer **
+** AI Engineer & Security Researcher **
 
 `build it` → `ship it` → `try to break it` → `patch it`
 
 ![Agents](https://img.shields.io/badge/AGENTS-00E5FF?style=for-the-badge&labelColor=04070e)
-![Gemini](https://img.shields.io/badge/GEMINI-FF4D6D?style=for-the-badge&labelColor=04070e)
+![RAG](https://img.shields.io/badge/RAG-FF4D6D?style=for-the-badge&labelColor=04070e)
 ![FastAPI](https://img.shields.io/badge/FASTAPI-7C3AED?style=for-the-badge&labelColor=04070e)
-![Google Cloud](https://img.shields.io/badge/GOOGLE_CLOUD-22C55E?style=for-the-badge&labelColor=04070e)
+![Security](https://img.shields.io/badge/SECURITY-22C55E?style=for-the-badge&labelColor=04070e)
 
 [**`SITE`**](https://aarondavidge.com) · [**`BLOG`**](https://aarondavidge.com/blog/) · [**`LINKEDIN`**](https://www.linkedin.com/in/aarondavidge/) · [**`X`**](https://x.com/44r0nd4vidg3)
 
@@ -23,14 +23,14 @@
 44r0n@mainframe:~$ whoami --verbose
 
   NAME     Aaron Davidge
-  ROLE     Software Engineer
+  ROLE     AI Engineer & Security Researcher
   EDU      ~110 credit hours toward a B.S. in Computer Science
            (Southeastern Louisiana Univ. · LSU) — algorithms, data
            structures, assembly, theory of computation, enterprise development,
            calculus through III, probability and differential equations,
            Self-taught everything after that.
-  FOCUS    Agent backends on Google's stack. FastAPI in a container
-           on Cloud Run, Gemini behind it, Model Armor either side.
+  FOCUS    Agentic systems, secure RAG, model tuning, and hardened runtimes.
+           Building the a4r0n.ai stack with security as a first-class concern.
   ALSO     Security-minded by habit — I read exploit write-ups and CVE postings for fun
            and design like someone's going to poke at it.
   STATUS   ◉ OPEN TO WORK — remote, hybrid, onsite. Will travel.
@@ -42,24 +42,64 @@
   agents that admit when they don't know, and shipping something a
   real person can click instead of a notebook nobody runs.
 
-  Everything in this profile is live.
+  Everything in this profile is live or actively being built.
 ```
 
 ---
 
 ## `$ ls -la ~/projects --status`
 
-> Honest status flags. **`SHIPPED`** = live, go use it. **`BUILDING`** = works, still on it. **`STATIC / WIP`** = the front end is real, the backend isn't wired yet. I don't list things that don't exist.
+> Honest status flags. **`SHIPPED`** = live, go use it. **`BUILDING`** = architecture + design complete, implementation in progress. **`STATIC / WIP`** = the front end is real, the backend isn't wired yet. I don't list things that don't exist.
 
 <table>
 <tr><th align="left">Link</th><th align="left">What it is</th><th align="left">Stack</th><th align="left">Status</th><th align="left">Code</th></tr>
+
+<tr>
+<td><b><a href="https://github.com/44r0nd4vidg3/a4r0n-rag">a4r0n-rag</a></b></td>
+<td>Secure RAG pipeline with hybrid retrieval, chunk-level ACLs, citations, and audit logging. Designed for agentic use.</td>
+<td><code>RAG</code> <code>Hybrid Search</code> <code>ACL</code> <code>Citations</code></td>
+<td>🔶 <b>BUILDING</b></td>
+<td><a href="https://github.com/44r0nd4vidg3/a4r0n-rag"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" height="20" alt="Code"></a></td>
+</tr>
+
+<tr>
+<td><b><a href="https://github.com/44r0nd4vidg3/a4r0n-agent">a4r0n-agent</a></b></td>
+<td>Multi-agent orchestration with planner/executor loop, sandboxed tools, memory isolation, and human-in-the-loop gates.</td>
+<td><code>Agents</code> <code>Sandbox</code> <code>Tools</code> <code>Memory</code></td>
+<td>🔶 <b>BUILDING</b></td>
+<td><a href="https://github.com/44r0nd4vidg3/a4r0n-agent"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" height="20" alt="Code"></a></td>
+</tr>
+
+<tr>
+<td><b><a href="https://github.com/44r0nd4vidg3/a4r0n-tune">a4r0n-tune</a></b></td>
+<td>Secure PEFT/LoRA tuning pipeline with data isolation, reproducible runs, and model registry.</td>
+<td><code>LoRA</code> <code>PEFT</code> <code>Registry</code> <code>Privacy</code></td>
+<td>🔶 <b>BUILDING</b></td>
+<td><a href="https://github.com/44r0nd4vidg3/a4r0n-tune"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" height="20" alt="Code"></a></td>
+</tr>
+
+<tr>
+<td><b><a href="https://github.com/44r0nd4vidg3/a4r0n-host">a4r0n-host</a></b></td>
+<td>Hardened hosting & runtime layer with strong isolation (container/microVM), RBAC, and observability.</td>
+<td><code>Isolation</code> <code>Runtime</code> <code>Scaling</code> <code>RBAC</code></td>
+<td>🔶 <b>BUILDING</b></td>
+<td><a href="https://github.com/44r0nd4vidg3/a4r0n-host"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" height="20" alt="Code"></a></td>
+</tr>
+
+<tr>
+<td><b><a href="https://github.com/44r0nd4vidg3/a4r0n-evals">a4r0n-evals</a></b></td>
+<td>Evaluation suite for agents, RAG, and models — covering capability, faithfulness, safety, and security.</td>
+<td><code>Evals</code> <code>Metrics</code> <code>Safety</code> <code>Security</code></td>
+<td>🔶 <b>BUILDING</b></td>
+<td><a href="https://github.com/44r0nd4vidg3/a4r0n-evals"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" height="20" alt="Code"></a></td>
+</tr>
 
 <tr>
 <td><b><a href="https://aarondavidge.com/assistant.html">A4RON.AI</a></b></td>
 <td>Containerized FastAPI agent on Cloud Run, fronted by an Application Load Balancer at <code>api.aarondavidge.com</code>, with Model Armor screening traffic in both directions around Gemini 3.5 Flash. Conversational only today — retrieval and tool calling are next.</td>
 <td><code>Cloud Run</code> <code>Docker</code> <code>FastAPI</code> <code>Load Balancer</code> <code>Model Armor</code> <code>Gemini 3.5 Flash</code></td>
 <td>🟢 <b>SHIPPED</b></td>
-<td><a href="https://github.com/44r0nd4vidg3/44r0nd4vidg3.github.io"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a>
+<td><a href="https://github.com/44r0nd4vidg3/44r0nd4vidg3.github.io"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a></td>
 </tr>
 
 <tr>
@@ -67,7 +107,7 @@
 <td>Automated pipeline ingesting Google Project Zero's root-cause analyses of in-the-wild zero-days into structured, queryable records. Handles messy source formatting and dedupes on re-run.</td>
 <td><code>Javascript</code> <code>Scraping</code> <code>Scheduled ingest</code></td>
 <td>🟢 <b>SHIPPED</b></td>
-<td><a href="https://github.com/44r0nd4vidg3/google_project_zero_blog_scraper"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a>
+<td><a href="https://github.com/44r0nd4vidg3/google_project_zero_blog_scraper"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a></td>
 </tr>
 
 <tr>
@@ -75,7 +115,7 @@
 <td>The hub tying the whole <code>aarondavidge.com</code> ecosystem together. Hand-built, no framework, full SEO + OG metadata.</td>
 <td><code>HTML</code> <code>Tailwind</code> <code>JavaScript</code></td>
 <td>🟢 <b>SHIPPED</b></td>
-<td><a href="https://github.com/44r0nd4vidg3/44r0nd4vidg3.github.io"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a>
+<td><a href="https://github.com/44r0nd4vidg3/44r0nd4vidg3.github.io"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a></td>
 </tr>
 
 <tr>
@@ -83,7 +123,7 @@
 <td>Storefront for the 44R0N mech line. Static build with demo product cards today — Stripe integration and real merch are the next phase.</td>
 <td><code>HTML</code> <code>Tailwind</code> <code>JavaScript</code></td>
 <td>🟢 <b>SHIPPED</b></td>
-<td><a href="https://github.com/44r0nd4vidg3/store.aarondavidge.com"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a>
+<td><a href="https://github.com/44r0nd4vidg3/store.aarondavidge.com"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a></td>
 </tr>
 
 <tr>
@@ -91,7 +131,7 @@
 <td>Field notes from the workshop — AI engineering, agentic development, and whatever broke this week. Static build, no CMS yet.</td>
 <td><code>HTML</code> <code>Tailwind</code> <code>JavaScript</code></td>
 <td>🟢 <b>SHIPPED</b></td>
-<td><a href="https://github.com/44r0nd4vidg3/blog.aarondavidge.com"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a>
+<td><a href="https://github.com/44r0nd4vidg3/blog.aarondavidge.com"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a></td>
 </tr>
 
 <tr>
@@ -99,8 +139,7 @@
 <td>MCP server for the SAM.gov Get Opportunities API — search federal contract opportunities from Claude in plain English</td>
 <td><code>Python</code></td>
 <td>🟢 <b>SHIPPED</b></td>
-<td><a href="https://github.com/44r0nd4vidg3/sam_gov_mcp"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a>
-</td>
+<td><a href="https://github.com/44r0nd4vidg3/sam_gov_mcp"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"height="20" alt="Visit site"></a></td>
 </tr>
 
 </table>
@@ -145,7 +184,7 @@ flowchart TD
 
 **Design decisions worth defending:** nothing reaches the model unscreened and nothing reaches the user unscreened — Model Armor sits on both legs, because a public bot on my own domain is an open prompt-injection surface. The agent runs as a container on Cloud Run behind a load balancer, so the public endpoint is decoupled from the runtime and the deploy is reproducible. The bot carries a visible *"AI · can be wrong"* disclosure and always has a path to a human.
 
-Retrieval comes next. Until it's grounded, an agent that confidently invents my résumé is worse than no agent — so it stays scoped to what it can actually answer.
+Retrieval comes next. Until it's grounded, an agent that confidently invents my résumé is worse than no agent — so it stays scoped to what it can actually answer. The new **a4r0n-rag** and **a4r0n-agent** repos are the foundation for that next step.
 
 ---
 
@@ -161,17 +200,18 @@ Retrieval comes next. Until it's grounded, an agent that confidently invents my 
   Google Cloud — Cloud Run · Application Load Balancing
   Git · GitHub Actions · GitHub Pages
 
-◑ FROM COURSEWORK  ── academic work, not production
+◐ FROM COURSEWORK  ── academic work, not production
   C++ (data structures) · Java (algorithms I & II) · Assembly
   Bash (systems administration) · Python (data science, Kaggle)
   React · Redux · Express · MongoDB (software engineering)
   Calculus I–III · calculus-based statistics (continuous and
   discrete distributions) · differential equations
 
-◐ IN THE LAB  ── actively learning, not yet shipped
-  RAG · embeddings & vector search · tool calling
-  multi-agent orchestration · agent evaluation harnesses
-  Flutter · PostgreSQL · Stripe · Kubernetes
+◑ IN THE LAB  ── actively building (architecture complete)
+  Secure RAG (a4r0n-rag) · multi-agent orchestration (a4r0n-agent)
+  model tuning & PEFT (a4r0n-tune) · hardened hosting (a4r0n-host)
+  agent/RAG evaluation harnesses (a4r0n-evals)
+  embeddings & vector search · tool calling · sandboxing
 
 ○ NOT CLAIMING  ── because I haven't done it yet
   everything else
@@ -183,7 +223,7 @@ Retrieval comes next. Until it's grounded, an agent that confidently invents my 
 
 ## `$ ./security --disclose`
 
-Security isn't my job title, it's how I build. I read exploit writeups and root-cause analyses for fun — that's literally what the [0DAY-RCA-PIPELINE](https://github.com/44r0nd4vidg3/google_project_zero_blog_scraper) exists to collect — and it shows up as secrets hygiene, screening what reaches my models, and assuming user input is hostile.
+Security isn't my job title, it's how I build. I read exploit writeups and root-cause analyses for fun — that's literally what the [0DAY-RCA-PIPELINE](https://github.com/44r0nd4vidg3/google_project_zero_blog_scraper) exists to collect — and it shows up as secrets hygiene, screening what reaches my models, and assuming user input is hostile. The new a4r0n-* repos bake security into the architecture from day one.
 
 - 📋 **Disclosure policy:** [aarondavidge.com/security](https://aarondavidge.com/security.html)
 - 🔐 Found something in one of my projects? Follow the policy above. I respond, I credit, and I don't lawyer.
